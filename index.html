@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Form</title>
+</head>
+<body>
+
+    <h1>Student Registration</h1>
+
+    <form id="myForm">
+        <label>Name:</label>
+        <input type="text" id="name">
+
+        <br><br>
+
+        <label>Email:</label>
+        <input type="email" id="email">
+
+        <br><br>
+
+        <label>City:</label>
+        <input type="text" id="city">
+
+        <br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <h2 id="message"></h2>
+
+    <script>
+        document.getElementById("myForm")
+            .addEventListener("submit", function(e){
+
+                e.preventDefault();
+
+                document.getElementById("message")
+                    .innerText = "Form Submitted Successfully";
+            });
+    </script>
+
+</body>
+</html>

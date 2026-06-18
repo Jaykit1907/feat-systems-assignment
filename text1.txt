@@ -1,0 +1,2 @@
+this is writing inside text file
+ new line writeen here
